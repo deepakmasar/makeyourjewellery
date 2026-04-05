@@ -1,0 +1,12 @@
+.socialMedia{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 70%;
+}
+
+.socialMedia button{
+    width: 50vh;
+    margin: 20px;
+}

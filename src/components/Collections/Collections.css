@@ -1,0 +1,66 @@
+
+/* collections.css */
+.collections-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.collections-page h1{
+  margin-bottom:40px ;
+}
+
+.collections-page h2{
+  margin-top: 50px;
+}
+.multi-container {
+  width: 900px;
+  overflow: hidden;
+  margin: 20px auto;
+  position: relative;
+}
+
+.multi-slider {
+  display: flex;
+}
+
+.slide {
+  min-width: 300px;
+  padding: 5px;
+}
+
+.slide img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 22px;
+  padding: 8px 12px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 5px;
+}
+
+.arrow.right {
+  right: 5px;
+}
+
+.arrow:hover {
+  color: rgb(67, 65, 65);
+  background: transparent;
+}
