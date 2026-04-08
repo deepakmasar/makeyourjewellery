@@ -1,6 +1,17 @@
 .banner {
-  background: #1e2f5c;
+  background: #011026;
   color: white;
   padding: 60px;
   text-align: center;
+  margin: 0;
+}
+.banner h2{
+  color: white;
+}
+.banner button{
+  margin-top: 5px;
+  border-radius: 0px;
+  background-color: rgb(101, 100, 100);
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.741);
 }

@@ -4,7 +4,22 @@
   padding: 0;
   box-sizing: border-box;
 }
+/* Body text */
+body {
+  font-family: 'Poppins', sans-serif;
+}
 
+/* Headings */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+h1, h2 {
+  letter-spacing: 1px;
+}
+
+body {
+  color: #333;
+}
 /* Body */
 body {
   font-family: 'Poppins', sans-serif;
@@ -20,7 +35,7 @@ h1, h2, h3 {
 
 /* Section spacing */
 .section {
-  padding: 80px 60px;
+  /* padding: 80px 60px; */
   text-align: center;
 }
 
@@ -75,4 +90,17 @@ img {
   color: white;
   padding: 60px;
   text-align: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
 }

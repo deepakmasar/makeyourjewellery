@@ -1,0 +1,59 @@
+.fade__wrapper {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+//    box-shadow: 1px 15px 20px 1px grey;
+   background-color: transparent;
+}
+
+.fade__container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+}
+
+.fade__image {
+  position: absolute;   /* IMPORTANT */
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%) scale(1.05);
+  width: 400px;
+  height: 85%;
+  object-fit: cover;
+  opacity: 0;           /* hide all */
+  transition: all 0.5s ease;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+.fade__image.active {
+  opacity: 1;           /* show only active */
+  transform: translateX(-50%) scale(1);
+  z-index: 2;
+}
+
+.fade__controls {
+  position: absolute;
+  bottom: 10px;      /* move to bottom */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 3;
+  color: black;
+  background-color: transparent;
+}
+.fade__controls button{
+    color: black;
+    background-color: transparent;
+    font-weight: bolder;
+}
+
+.fade__controls button:hover{
+    color: black;
+    background-color: transparent;
+}

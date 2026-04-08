@@ -1,66 +1,309 @@
-
-/* collections.css */
+/* Page */
 .collections-page {
+  position:relative;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  width: 90%;
-  margin: auto;
-  text-align: center;
-}
-
-.collections-page h1{
-  margin-bottom:40px ;
-}
-
-.collections-page h2{
-  margin-top: 50px;
-}
-.multi-container {
-  width: 900px;
-  overflow: hidden;
-  margin: 20px auto;
-  position: relative;
-}
-
-.multi-slider {
-  display: flex;
-}
-
-.slide {
-  min-width: 300px;
-  padding: 5px;
-}
-
-.slide img {
   width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 10px;
+  margin: auto;
+  margin-top: 50px;
+  text-align: center;
+  /* border: 1px solid black; */
+  padding: 0 0%;
+  z-index: 1;
+  scroll-margin-top: 80px;
 }
 
-.arrow {
+.collections-page h1 {
+  margin-bottom: 40px;
+}
+
+.collections-page h2 {
+  margin-top: 40px;
+}
+
+/* jcard */
+.collection-cards {
+  margin: 0% 10%;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  /* border: 1px solid red; */
+  border-radius: 0px;
+}
+
+.jcard {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 0px;
+  box-shadow: 10px 10px 10px grey;
+  /* border: 1px solid red; */
+}
+.jcard img {
+  width: 100%;
+  height: 110%;
+  object-fit: cover;
+  transition: 0.4s ease;
+  border-radius: 0px;
+}
+
+.overlay {
   position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: transparent;
+  inset: 0;
+  /* background: rgba(0,0,0,0.3); */
+  /* backdrop-filter: blur(1px); */
+  border-radius: 0px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  color: white;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  padding: 0px 0px 10px 0px;
+}
+
+.overlay h2{
+  color: beige;
+  font-weight: 800;
+}
+.jcard:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  z-index: 2;
+}
+/* .jcard:hover .overlay {
+  background: rgba(0,0,0,0.5);
+} */
+
+/* grid */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  gap: 10px;
+  padding: 0px;
+  width: 70%;
+}
+
+.grid-item img {
+  width: 100%;
+  height: 250px;
+  max-width: 250px;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(117, 113, 113, 0.2);
+  transition: 0.3s ease;
+}
+
+.grid-item img:hover {
+  transform: scale(1.05);
+}
+
+
+.collections-page p{
+  margin: 0px 5%;
+}
+
+.necklaces, .bracelets, .earings{
+  background-color: white;
+}
+.pendants , .bracelets, .necklaces , .charms, .earings{
+  margin: 2% 0;
+  padding: 2% 1%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  /* border: 1px solid black; */
+}
+.collection-title{
+  display: flex;
+  height: 100%;
+  width: 30%;
+  /* border: 1px solid black; */
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+
+}
+.collection-title h2{
+  margin-bottom: 50px;
+}
+
+
+
+
+
+/* product display page ui */
+.collectionDisplayCards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.product-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.product-info {
+  padding: 15px;
+  text-align: left;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product-info h3 {
+  font-size: 13px;
+}
+
+.price {
+  color: black;
+  font-size: 13px;
+  font-weight:500;
+}
+
+.product-info button {
+  width: 100%;
+  padding: 8px;
+  background: black;
   color: white;
   border: none;
-  font-size: 22px;
-  padding: 8px 12px;
   cursor: pointer;
-  z-index: 10;
 }
 
-.arrow.left {
-  left: 5px;
+.product-info button:hover {
+  background: #D4AF37;
+  color: black;
 }
 
-.arrow.right {
-  right: 5px;
+
+
+
+
+/* ---------------- TABLET ---------------- */
+@media (max-width: 1024px) {
+  .pendants,
+  .bracelets,
+  .necklaces,
+  .charms,
+  .earings {
+    flex-direction: column;   /* 🔥 stack */
+    text-align: center;
+  }
+
+  .collection-title {
+    width: 100%;   /* full width */
+  }
+
+  .grid-container {
+    width: 100%;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+ 
+  .collection-cards {
+    grid-template-columns: repeat(2, 1fr);
+    /* Tablet = 2 */
+  }
+
+  .collectionDisplayCards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .product-card img {
+    height: 220px;
+  }
 }
 
-.arrow:hover {
-  color: rgb(67, 65, 65);
-  background: transparent;
+/* ---------------- MOBILE ---------------- */
+@media (max-width: 768px) {
+   .pendants,
+  .bracelets,
+  .necklaces,
+  .charms,
+  .earings {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .collection-title {
+    width: 100%;
+  }
+
+  .collection-title h2 {
+    margin-bottom: 10px;
+  }
+
+  .grid-container {
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);  /* single column */
+  }
+
+  .grid-item img {
+    height: auto;
+  }
+  
+  
+  .collection-cards {
+    grid-template-columns: repeat(2, 1fr);
+    /* Mobile = 2 */
+    gap: 10px;
+  }
+
+  .jcard {
+    height: 180px;
+  }
+
+  .overlay{
+    font-size: 12px;
+  }
+
+  .collectionDisplayCards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-card img {
+    height: 200px;
+  }
+
+  .product-info h3 {
+    font-size: 14px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .product-info button {
+    padding: 6px;
+    font-size: 13px;
+  }
+
 }
+
+
+
